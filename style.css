@@ -1,0 +1,53 @@
+body {
+    background-color: rgb(159, 219, 218);
+    align-content: center;
+    align-self: center;
+    alignment-baseline: central;
+}
+
+header{
+    background-color: aqua;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: auto;
+    margin: auto;
+    border : 1px;
+    box-shadow: inset;
+    flex: 0svw;   
+}
+
+main{
+    padding: auto;
+    margin: auto;
+    border: 1px;
+    background: white;
+}
+
+footer{
+    padding: auto;
+    margin : auto;
+    border : 20px ;
+}
+
+
+.intro{
+    text-align: center;
+}	
+
+#operation{
+    background-color: beige;
+    margin-left: auto;
+    margin-bottom: 0ch;
+    margin-top: 0cm;      
+}
+
+#submitbtn{
+    border: 20px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+
+#bottom{
+    vertical-align: bottom;
+}
+
